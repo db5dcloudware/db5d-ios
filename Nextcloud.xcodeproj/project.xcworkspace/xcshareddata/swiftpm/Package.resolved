@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nextcloud/NextcloudKit",
       "state" : {
-        "revision" : "49eee789ab676d6aba0020ccbe0d850f62e1d449",
-        "version" : "7.6.4"
+        "revision" : "45a88d5291b6dbbb056aa47a0ccf1166ed2170c7",
+        "version" : "7.8.3"
       }
     },
     {
