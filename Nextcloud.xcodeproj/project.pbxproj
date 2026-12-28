@@ -7076,7 +7076,7 @@
 			repositoryURL = "https://github.com/tilltue/TLPhotoPicker";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 2.2.3;
 			};
 		};
 		F753BA91281FD8010015BFB6 /* XCRemoteSwiftPackageReference "EasyTipView" */ = {
