@@ -357,8 +357,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tilltue/TLPhotoPicker",
       "state" : {
-        "revision" : "91d7bca65721928af30c6a2bb1a1f517f7862964",
-        "version" : "2.1.21"
+        "revision" : "a9d5855aa663dc0c1938d9f9f481573e11e3c5e7",
+        "version" : "2.2.3"
       }
     },
     {
